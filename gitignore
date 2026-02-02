@@ -1,0 +1,8 @@
+#secret environment variables
+.env/
+
+#virtual environment files
+.venv/
+
+#IDE files
+.idea/
